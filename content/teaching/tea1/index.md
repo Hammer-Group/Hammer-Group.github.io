@@ -4,6 +4,6 @@ level: "本科课程"
 grade: "大三上"
 semester: "秋季"
 teachers:
-  - 董政呈
+  - 董政呈，田猛
 weight: 2
 ---
