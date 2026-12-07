@@ -1,16 +1,15 @@
 ---
-title: "Risk-Based Collaborative Planning for Cyber-Physical-Social Distribution Systems Against Extreme Weather[J]"
+title: "Topology-Aware Robust and Safe Graph Reinforcement Learning for Distribution Network Fault Restoration under Observation Disturbances[J]"
 authors:
-- Xin Liu
 - Meng Tian
+- Xinyi Liu
 - Zhengcheng Dong*
-- Xiaopeng Ou
-- Fangqi Shi
-- Jingang Lai
+- Zihao Zhang
+- Hao Li
 author_notes:
 - "Equal contribution"
 - "Equal contribution"
-date: "2026-09-07T00:00:00Z"
+date: "2026-12-03T00:00:00Z"
 
 publication_types: ["2"]
 
